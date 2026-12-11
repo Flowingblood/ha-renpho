@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Renpho verbinden",
+        "description": "Melde dich mit E-Mail-Adresse und Passwort deines Renpho-Health-Kontos an. Dadurch kann die aktive Sitzung der Renpho-App beendet werden.",
+        "data": {
+          "email": "E-Mail-Adresse",
+          "password": "Passwort"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Renpho erneut verbinden",
+        "description": "Die Renpho-Cloud-Sitzung ist abgelaufen oder wurde ersetzt. Gib das Passwort für {email} ein. Dadurch kann die aktive Sitzung der Renpho-App beendet werden.",
+        "data": {
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Renpho hat E-Mail-Adresse oder Passwort abgelehnt oder die Konto-ID hat sich geändert.",
+      "cannot_connect": "Verbindung zu Renpho fehlgeschlagen. Prüfe die Verbindung und versuche es erneut."
+    },
+    "abort": {
+      "already_configured": "Dieses Renpho-Konto ist bereits eingerichtet.",
+      "reauth_successful": "Renpho wurde erneut verbunden."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "weight": { "name": "Gewicht" },
+      "bmi": { "name": "BMI" },
+      "body_fat": { "name": "Körperfett" },
+      "body_water": { "name": "Körperwasser" },
+      "muscle_mass": { "name": "Muskelmasse" },
+      "bone_mass": { "name": "Knochenmasse" },
+      "bmr": { "name": "Grundumsatz" },
+      "visceral_fat": { "name": "Viszerales Fett" },
+      "body_age": { "name": "Körperalter" },
+      "protein": { "name": "Protein" },
+      "subcutaneous_fat": { "name": "Subkutanes Fett" },
+      "lean_body_mass": { "name": "Magere Körpermasse" },
+      "fat_free_mass": { "name": "Fettfreie Masse" },
+      "heart_rate": { "name": "Herzfrequenz" }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "domain": "renpho",
+  "name": "Renpho",
+  "codeowners": ["@Flowingblood"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/Flowingblood/ha-renpho",
+  "iot_class": "cloud_polling",
+  "requirements": ["renpho-api==0.5.1"],
+  "version": "0.1.0",
+  "min_ha_version": "2025.1.0"
+}

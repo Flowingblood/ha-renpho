@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Renpho",
+        "description": "Use the email and password for your Renpho Health account. Signing in may end the active Renpho app session.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reconnect Renpho",
+        "description": "The Renpho cloud session expired or was replaced. Enter the password for {email}. Signing in may end the active Renpho app session.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Renpho rejected the email or password, or the account ID changed.",
+      "cannot_connect": "Could not connect to Renpho. Check the connection and try again."
+    },
+    "abort": {
+      "already_configured": "This Renpho account is already configured.",
+      "reauth_successful": "Renpho was reconnected."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "weight": { "name": "Weight" },
+      "bmi": { "name": "BMI" },
+      "body_fat": { "name": "Body fat" },
+      "body_water": { "name": "Body water" },
+      "muscle_mass": { "name": "Muscle mass" },
+      "bone_mass": { "name": "Bone mass" },
+      "bmr": { "name": "Basal metabolic rate" },
+      "visceral_fat": { "name": "Visceral fat" },
+      "body_age": { "name": "Body age" },
+      "protein": { "name": "Protein" },
+      "subcutaneous_fat": { "name": "Subcutaneous fat" },
+      "lean_body_mass": { "name": "Lean body mass" },
+      "fat_free_mass": { "name": "Fat-free mass" },
+      "heart_rate": { "name": "Heart rate" }
+    }
+  }
+}
